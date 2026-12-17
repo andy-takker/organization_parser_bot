@@ -41,7 +41,7 @@ You can try to using that bot [here](https://t.me/yandex_parser_bot).
 For running and building app you need to get source code of this repo:
 
 ```bash
-git clone https://github.com/andy-takker/organization_parser
+git clone https://github.com/andy-takker/organization_parser_bot.git
 ```
 
 or you can get public docker image from Docker hub for ARM64 ([here](https://hub.docker.com/r/andytakker/organization_parser)).
